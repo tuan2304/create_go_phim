@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Luyện gõ kiểu 10FastFingers</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="top-header">
+        <div class="left-top-header">
+          <img src="https://10fastfingers.com/img/layout/logo%402x.png?1753351478" alt="">
+          <span>Cải thiện tốc độ đánh máy</span>
+        </div>
+        <div class="right-top-header">
+          <img src="https://10fastfingers.com/img/sonstiges/patreon.png?1753351478" alt="">
+          <a href="">Diễn đàn</a>
+          <a href="">FAQ</a>
+          <a href="">Supporter</a>
+        </div>
+      </div>
+      <div class="line"></div>
+      <div class="bottom-header">
+        <div class="left-bottom-header">
+          <a href="">Language: Vietnamese</a>
+          <span class="material-symbols-outlined">
+            stat_minus_1
+          </span>
+
+        </div>
+        <div class="right-bottom-header">
+          <a href="">Đăng nhập / Tạo tài khoản</a>
+        </div>
+      </div>
+    </div>
+    <div class="middle-container">
+      <div class="middle">
+        <div class="left-middle">
+          <div class="result-box" id="result">
+            <h3>Kết quả</h3>
+            <div class="result-line">
+              <span class="label">WPM</span>
+              <span class="value" id="wpm">0</span>
+            </div>
+            <div class="result-line">
+              <span class="label">Tổng hợp phím</span>
+              <span class="value">
+                (<span style="color:green" id="correct-keys">0</span>
+                <span style="color:red" id="wrong-keys">0</span>)
+                <span id="total-keys">0</span>
+              </span>
+            </div>
+            <div class="result-line">
+              <span class="label">Độ chính xác</span>
+              <span class="value" id="accuracy">0%</span>
+            </div>
+            <div class="result-line">
+              <span class="label">Những từ đúng</span>
+              <span class="value" style="color:green" id="correct-words">0</span>
+            </div>
+            <div class="result-line">
+              <span class="label">Những từ sai</span>
+              <span class="value" style="color:red" id="wrong-words">0</span>
+            </div>
+            <button class="fb-btn"> <img
+                src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Facebook_logo_%28square%29.png" alt=""> Chia sẻ
+              qua Facebook</button>
+          </div>
+        </div>
+        <div class="right-middle">
+          <div class="top-right-middle">
+            <button class="login">Đăng nhập</button>
+            <button class="language">Vietnamese <span class="material-symbols-outlined">
+                arrow_drop_down
+              </span></button>
+            <span>Chuyển đổi ngôn ngữ kiểm tra đánh máy</span>
+          </div>
+          <div class="middle-right-middle">
+            <div id="words"></div>
+            <div class="text-word"> <input id="input" type="text" />
+              <div id="timer">60</div>
+              <button id="reset"><span class="material-symbols-outlined">
+                  cached
+                </span>
+              </button>
+            </div>
+            <div class="bottom-right-middle">
+
+
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="top-footer"></div>
+      <div class="bottom-footer">
+        <div class="left-bottom-footer">
+          <span>About</span>
+          <a href="">Impressum</a>
+          <a href="">Privacy Policy / Datenschutzerklärung</a>
+          <a href="">Cookie Policy</a>
+          <a href="">GDPR / DSGVO FAQ</a>
+          <a href="">Twitter @10FastFingers_</a>
+          <a href="">Supporter</a>
+          <p>Founded on October 17th 2007</p>
+        </div>
+        <div class="middle-bottom-footer">
+          <span>Typing Test</span>
+          <a href="">Translate 10FastFingers</a>
+          <a href="">FAQ</a>
+          <a href="">Typing Test</a>
+          <a href="">Typing Achievements</a>
+        </div>
+        <div class="right-bottom-footer">
+          <span>Links</span>
+          <a href="">Build, Launch and Grow</a>
+          <a href="">How fast can you type on your phone?</a>
+          <a href="">Virtual Keyboard</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./script.js">
+  </script>
+
+</body>
+
+</html>
